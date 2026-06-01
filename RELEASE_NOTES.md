@@ -1,5 +1,26 @@
 # @mdn/browser-compat-data release notes
 
+## [v8.0.2](https://github.com/mdn/browser-compat-data/releases/tag/v8.0.2)
+
+June 1, 2026
+
+### Additions
+
+- `api.SVGTextPathElement.side` ([#29778](https://github.com/mdn/browser-compat-data/pull/29778))
+- `browsers.deno.releases.2.7.14` ([#29724](https://github.com/mdn/browser-compat-data/pull/29724))
+- `browsers.deno.releases.2.7.2` ([#29724](https://github.com/mdn/browser-compat-data/pull/29724))
+- `browsers.deno.releases.2.7.6` ([#29724](https://github.com/mdn/browser-compat-data/pull/29724))
+- `browsers.deno.releases.2.7.8` ([#29724](https://github.com/mdn/browser-compat-data/pull/29724))
+- `browsers.deno.releases.2.8` ([#29724](https://github.com/mdn/browser-compat-data/pull/29724))
+- `browsers.opera.releases.134` ([#29769](https://github.com/mdn/browser-compat-data/pull/29769))
+
+### Statistics
+
+- 12 contributors have changed 38 files with 894 additions and 118 deletions in 16 commits ([`next...v8.0.2`](https://github.com/mdn/browser-compat-data/compare/next...v8.0.2))
+- 19,753 total features
+- 1,252 total contributors
+- 5,679 total stargazers
+
 ## [v8.0.1](https://github.com/mdn/browser-compat-data/releases/tag/v8.0.1)
 
 May 29, 2026
